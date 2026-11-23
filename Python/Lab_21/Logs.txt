@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "d:\Vs Code Files\Lab21.py", line 35, in <module>
+    print(f'{get_document_statistics()}')
+             ~~~~~~~~~~~~~~~~~~~~~~~^^
+TypeError: get_document_statistics() missing 1 required positional argument: 'filename'
+
+Traceback (most recent call last):
+  File "d:\Vs Code Files\Lab21.py", line 30, in <module>
+    choice = int(input('Enter choice (1-3): '))
+ValueError: invalid literal for int() with base 10: '& C:/Users/Dikshant/AppData/Local/Programs/Python/Python313/python.exe "d:/Vs Code Files/Lab21.py"
